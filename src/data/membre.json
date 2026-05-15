@@ -1,0 +1,20 @@
+[
+  {
+    "nom": "MACK LAFOND",
+    "email": "lafond@gmail.com",
+    "estActif": true,
+    "profil": "Fondateur"
+  },
+  {
+    "nom": "Marie Lepen",
+    "email": "marielepne@gmail.com",
+    "estActif": true,
+    "profil": "Secreataire"
+  },
+  {
+    "nom": "Macron",
+    "email": "macron@gmail.com",
+    "estActif": false,
+    "profil": "Beau parleur"
+  }
+]

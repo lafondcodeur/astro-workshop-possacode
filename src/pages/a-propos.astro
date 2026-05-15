@@ -1,0 +1,16 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Membre from '../data/membre.json'
+---
+
+<Layout>
+	<h1>A-propos</h1>
+    {Membre.map((mbr) => ( 
+            <div class="bg-blue-100 mb-2">
+                <strong class="text-orange-300">{mbr.nom}</strong>
+                <p>{mbr.email}</p>
+                <p>{mbr.profil}</p>
+                <p>{mbr.estActif}</p>   
+            </div>
+    ))}
+</Layout>
